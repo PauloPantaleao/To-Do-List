@@ -1,0 +1,18 @@
+[
+  {
+    "descricao": "Estudar python",
+    "conclusao": true
+  },
+  {
+    "descricao": "Falar com o claude",
+    "conclusao": true
+  },
+  {
+    "descricao": "Comer",
+    "conclusao": false
+  },
+  {
+    "descricao": "Dormir",
+    "conclusao": false
+  }
+]
